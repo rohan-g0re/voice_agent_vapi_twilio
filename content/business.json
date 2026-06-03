@@ -1,0 +1,33 @@
+{
+  "name": "RamGrows Tax",
+  "area": "Kings County, NY",
+  "source": "https://ramgrowstaxes.com/",
+  "hours_policy": "By appointment; staff will confirm exact availability.",
+  "location_policy": "RamGrows Tax serves Brooklyn and Kings County, NY. Confirm exact appointment details with staff.",
+  "services": [
+    {
+      "name": "Personal tax filing",
+      "description": "Individual tax return preparation with attention to deductions, credits, accuracy, and timely filing."
+    },
+    {
+      "name": "Business tax planning",
+      "description": "Planning support for small businesses that want to minimize liabilities, improve compliance, and optimize deductions."
+    },
+    {
+      "name": "Tax preparation",
+      "description": "Preparation support for individuals and businesses navigating tax filing requirements."
+    },
+    {
+      "name": "Tax planning",
+      "description": "Personalized planning for businesses and individuals seeking clearer tax strategy and better financial decisions."
+    },
+    {
+      "name": "Tax audit assistance",
+      "description": "Assistance for clients facing audit questions, compliance issues, or tax-authority follow-up."
+    },
+    {
+      "name": "Tax issue resolution",
+      "description": "Message capture and staff follow-up for refund, document, notice, status, or tax-authority issues."
+    }
+  ]
+}

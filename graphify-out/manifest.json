@@ -1,0 +1,126 @@
+{
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\config.py": {
+    "mtime": 1780452689.5987406,
+    "hash": "ee7400ba5a85e701a0c6c36c64bde9c5"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\content_loader.py": {
+    "mtime": 1780452689.5999403,
+    "hash": "790a22b9e3e62d4eeef91575d1e95e72"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\database.py": {
+    "mtime": 1780452689.5987406,
+    "hash": "b08472c06702047c780bb9a403b7fa55"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\main.py": {
+    "mtime": 1780452689.6156569,
+    "hash": "62e577d6c76aa8f4a2e6a6c631d508b5"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\__init__.py": {
+    "mtime": 1780452689.5974195,
+    "hash": "fdf4553f96af3709197ef34e1f969c76"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\api\\dashboard.py": {
+    "mtime": 1780452689.614251,
+    "hash": "7f66c6c1df0c9f09667476d8ef0a686e"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\api\\vapi.py": {
+    "mtime": 1780496474.7892709,
+    "hash": "69c9cebc4fd09614263796dee848ac90"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\services\\deepseek_proxy.py": {
+    "mtime": 1780452689.6114106,
+    "hash": "680ec9fb915e36338a56475027bce6f9"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\services\\twilio_sms.py": {
+    "mtime": 1780452689.6008587,
+    "hash": "0573f21a549e4f8c2efb9692e41ab44a"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\tests\\conftest.py": {
+    "mtime": 1780452689.6162634,
+    "hash": "487a994cd8ca1b844eee3c24fa8f81da"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\tests\\test_call_events.py": {
+    "mtime": 1780454974.27887,
+    "hash": "8162bee9adc25b6b56202d7d6303924c"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\tests\\test_llm_proxy.py": {
+    "mtime": 1780452689.6162634,
+    "hash": "559bbdb3722197859ce1ef8fd11b644c"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\app\\tests\\test_vapi_tools.py": {
+    "mtime": 1780454974.299149,
+    "hash": "fb96e07b3f5d989eb642c64b0b65fae1"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\next-env.d.ts": {
+    "mtime": 1780496794.52347,
+    "hash": "d0f8375ae1199dc7acd3977fc33b78b8"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\next.config.ts": {
+    "mtime": 1780452930.6874306,
+    "hash": "4136ec0976ca6fba7423ef6c46142af0"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\vitest.config.ts": {
+    "mtime": 1780452930.6874306,
+    "hash": "a5cfb2d2d815ff09352219c2ee08d3c8"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\app\\layout.tsx": {
+    "mtime": 1780452930.6998706,
+    "hash": "dd5cc6271c1799c17d913817ed6322bb"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\app\\page.tsx": {
+    "mtime": 1780452930.7024307,
+    "hash": "718e0cdcc2031eaddbd340f7fa0118be"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\components\\operator-dashboard.tsx": {
+    "mtime": 1780452930.6998706,
+    "hash": "e99755fb2602356258efbbb07d0a761e"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\lib\\api.ts": {
+    "mtime": 1780452930.6998706,
+    "hash": "0f81ee14de94da6bc9c20a6f3ae091d1"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\tests\\operator-dashboard.test.tsx": {
+    "mtime": 1780454974.299149,
+    "hash": "2eed93b0d24b19268e140518695486b4"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\frontend\\tests\\setup.ts": {
+    "mtime": 1780452930.688473,
+    "hash": "3709e3aa95abf0544678f0f2d9b46702"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\AGENTS.md": {
+    "mtime": 1780455655.09597,
+    "hash": "52a7acfbe6627cfc7905df29994ec7f8"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\cursor.md": {
+    "mtime": 1780452167.449537,
+    "hash": "bbe886db895bb085e7b3e9b817ab1321"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\backend\\requirements.txt": {
+    "mtime": 1780452689.5884862,
+    "hash": "2758ece4341a17e1ba2a502dc039a699"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\docs\\live-demo-script.md": {
+    "mtime": 1780452743.8889508,
+    "hash": "61d9ea357bfcc5497030bc9a3f818f3d"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\docs\\product_idea.md": {
+    "mtime": 1780449326.1871247,
+    "hash": "8a438e9e4dab70d275bff9a585ce6ea0"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\docs\\provider-notes.md": {
+    "mtime": 1780452743.871884,
+    "hash": "9ed59d7b89f94e527953460ea4be8109"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\docs\\setup.md": {
+    "mtime": 1780454974.299149,
+    "hash": "ebd3f9b7f2249eef7570d0e3f38ebfab"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\docs\\checkpoints\\2026-06-02-001-voice-front-desk-implementation.md": {
+    "mtime": 1780456320.2188494,
+    "hash": "0d30b16cef293213ca597588bf366c6d"
+  },
+  "D:\\STUFF\\Projects\\ramgrows_voice_system\\plans\\2026-06-02-001-feat-voice-front-desk-plan.md": {
+    "mtime": 1780451707.1729605,
+    "hash": "bc4bbf8dbabbd31aa7f71572c4de8890"
+  }
+}

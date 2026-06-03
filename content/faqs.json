@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Do you handle personal tax filing?",
+    "answer": "Yes. RamGrows Tax helps with personal tax filing and works to prepare accurate, timely returns while identifying eligible deductions and credits."
+  },
+  {
+    "question": "Do you help businesses?",
+    "answer": "Yes. RamGrows Tax provides business tax planning and tax preparation support for businesses that need help with compliance, deductions, and tax strategy."
+  },
+  {
+    "question": "Can you help with a tax audit?",
+    "answer": "Yes. RamGrows Tax offers tax audit assistance. For audit notices or deadlines, collect the caller's details and escalate for staff review."
+  },
+  {
+    "question": "Can you check whether my refund or return is done?",
+    "answer": "Do not claim access to private client records. Collect the caller's name, best callback phone, and message, then offer staff follow-up."
+  },
+  {
+    "question": "What are your hours?",
+    "answer": "Appointments are confirmed by staff. Capture the caller's preferred day and time rather than promising availability."
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "RamGrows Tax serves Brooklyn and Kings County, NY. Confirm exact appointment details with staff."
+  }
+]

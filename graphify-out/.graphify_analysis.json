@@ -1,0 +1,284 @@
+{
+  "communities": {
+    "0": [
+      "agents_active_plan_priority",
+      "agents_graph_checkpoint_protocol",
+      "agents_no_secrets_or_pii",
+      "checkpoint_graphify_semantic_gap",
+      "checkpoint_implementation_handoff",
+      "cursor_controlled_dynamic_agents",
+      "live_demo_booking_flow",
+      "live_demo_script",
+      "live_demo_urgent_flow",
+      "plan_backend_api_endpoints",
+      "plan_core_sqlite_entities",
+      "plan_dashboard_design",
+      "plan_test_plan",
+      "plan_voice_front_desk",
+      "provider_deepseek_proxy",
+      "provider_twilio_usage",
+      "provider_vapi_configuration",
+      "requirements_backend_dependencies",
+      "requirements_fastapi",
+      "requirements_httpx",
+      "requirements_sqlite_persistence",
+      "setup_environment_variables",
+      "setup_local_tunnel",
+      "setup_vapi_tool_shapes"
+    ],
+    "1": [
+      "api_dashboard_get_call",
+      "api_dashboard_list_bookings",
+      "api_dashboard_list_calls",
+      "api_dashboard_list_escalations",
+      "api_dashboard_load_json",
+      "api_dashboard_query_one",
+      "app_content_loader_build_system_prompt",
+      "backend_app_api_dashboard_py",
+      "backend_app_content_loader_py",
+      "backend_app_services_deepseek_proxy_py",
+      "services_deepseek_proxy_deepseek_headers",
+      "services_deepseek_proxy_make_http_client",
+      "services_deepseek_proxy_prepare_deepseek_payload",
+      "services_deepseek_proxy_proxy_chat_completion"
+    ],
+    "2": [
+      "app_page_home",
+      "components_operator_dashboard_callrow",
+      "components_operator_dashboard_formatdate",
+      "components_operator_dashboard_hasflag",
+      "components_operator_dashboard_latesttime",
+      "components_operator_dashboard_refresh",
+      "components_operator_dashboard_selectcall",
+      "components_operator_dashboard_stat",
+      "frontend_app_page_tsx",
+      "frontend_components_operator_dashboard_tsx",
+      "frontend_lib_api_ts",
+      "lib_api_fetchcalldetail",
+      "lib_api_fetchdashboarddata",
+      "lib_api_getjson"
+    ],
+    "3": [
+      "app_config_load_settings",
+      "app_config_settings",
+      "app_config_twilio_configured",
+      "app_main_create_app",
+      "backend_app_config_py",
+      "backend_app_main_py",
+      "backend_app_tests_conftest_py",
+      "backend_app_tests_test_llm_proxy_py",
+      "tests_conftest_client",
+      "tests_test_llm_proxy_test_deepseek_proxy_forwards_openai_payload_and_tool_metadata",
+      "tests_test_llm_proxy_test_deepseek_proxy_reports_missing_api_key",
+      "tests_test_llm_proxy_test_deepseek_proxy_returns_clear_error_on_deepseek_failure",
+      "tests_test_llm_proxy_test_deepseek_proxy_streams_sse_chunks"
+    ],
+    "4": [
+      "api_vapi_call_ended",
+      "api_vapi_call_id_from_payload",
+      "api_vapi_caller_name_from_payload",
+      "api_vapi_caller_phone_from_payload",
+      "api_vapi_create_booking",
+      "api_vapi_create_escalation",
+      "api_vapi_extract_tool_call",
+      "api_vapi_first_present",
+      "api_vapi_require_fields",
+      "api_vapi_transcript_from_event",
+      "api_vapi_vapi_tool_response",
+      "backend_app_api_vapi_py"
+    ],
+    "5": [
+      "backend_app_services_twilio_sms_py",
+      "backend_app_tests_test_vapi_tools_py",
+      "services_twilio_sms_twiliosmsservice",
+      "services_twilio_sms_twiliosmsservice_init",
+      "services_twilio_sms_twiliosmsservice_send_staff_alert",
+      "tests_test_vapi_tools_recordingsmsservice",
+      "tests_test_vapi_tools_test_booking_tool_persists_booking_visible_in_queue",
+      "tests_test_vapi_tools_test_booking_tool_rejects_missing_contact_without_partial_records",
+      "tests_test_vapi_tools_test_escalation_tool_creates_record_and_sends_sms_when_configured",
+      "tests_test_vapi_tools_test_escalation_tool_records_not_configured_sms_without_credentials",
+      "tests_test_vapi_tools_test_vapi_tool_payload_shape_returns_results_list"
+    ],
+    "6": [
+      "app_database_add_tool_event",
+      "app_database_connect",
+      "app_database_init_db",
+      "app_database_json_dump",
+      "app_database_row_to_dict",
+      "app_database_rows_to_dicts",
+      "app_database_transaction",
+      "app_database_upsert_call",
+      "app_database_utc_now",
+      "backend_app_database_py"
+    ],
+    "7": [
+      "agents_demo_scope_rules",
+      "agents_repo_operating_guide",
+      "cursor_cursor_operating_guide",
+      "live_demo_sensitive_status_flow",
+      "plan_assistant_behavior",
+      "plan_standalone_v1_decision",
+      "product_front_desk_concept",
+      "product_georgian_ready_caveat",
+      "product_p_zero_rubric",
+      "product_system1_shared_backend"
+    ],
+    "8": [
+      "backend_app_tests_test_call_events_py",
+      "tests_test_call_events_test_call_ended_webhook_persists_final_call_idempotently",
+      "tests_test_call_events_test_call_lifecycle_booking_then_final_report_updates_one_call",
+      "tests_test_call_events_test_invalid_call_ended_payload_does_not_create_records"
+    ],
+    "9": [
+      "app_init_rationale_1",
+      "backend_app_init_py"
+    ],
+    "10": [
+      "app_layout_rootlayout",
+      "frontend_app_layout_tsx"
+    ],
+    "11": [
+      "frontend_next_config_ts"
+    ],
+    "12": [
+      "frontend_vitest_config_ts"
+    ],
+    "13": [
+      "frontend_tests_setup_ts"
+    ],
+    "14": [
+      "next_env_d_ts"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11,
+    "1": 0.2,
+    "2": 0.22,
+    "3": 0.18,
+    "4": 0.47,
+    "5": 0.22,
+    "6": 0.36,
+    "7": 0.22,
+    "8": 0.5,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0
+  },
+  "gods": [
+    {
+      "id": "api_vapi_create_escalation",
+      "label": "create_escalation()",
+      "degree": 9
+    },
+    {
+      "id": "api_vapi_first_present",
+      "label": "first_present()",
+      "degree": 8
+    },
+    {
+      "id": "api_vapi_create_booking",
+      "label": "create_booking()",
+      "degree": 8
+    },
+    {
+      "id": "plan_voice_front_desk",
+      "label": "RamGrows Voice Front Desk Technical Plan",
+      "degree": 8
+    },
+    {
+      "id": "services_twilio_sms_twiliosmsservice",
+      "label": "TwilioSmsService",
+      "degree": 6
+    },
+    {
+      "id": "lib_api_fetchdashboarddata",
+      "label": "fetchDashboardData()",
+      "degree": 6
+    },
+    {
+      "id": "app_main_create_app",
+      "label": "create_app()",
+      "degree": 5
+    },
+    {
+      "id": "app_config_settings",
+      "label": "Settings",
+      "degree": 4
+    },
+    {
+      "id": "api_dashboard_load_json",
+      "label": "load_json()",
+      "degree": 4
+    },
+    {
+      "id": "api_vapi_call_id_from_payload",
+      "label": "call_id_from_payload()",
+      "degree": 4
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Repo Operating Guide",
+      "target": "RamGrows Voice Front Desk Technical Plan",
+      "source_files": [
+        "AGENTS.md",
+        "plans/2026-06-02-001-feat-voice-front-desk-plan.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Active Plan Takes Priority Over Product Narrative",
+      "target": "RamGrows Voice Front Desk Technical Plan",
+      "source_files": [
+        "AGENTS.md",
+        "plans/2026-06-02-001-feat-voice-front-desk-plan.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "rationale_for",
+      "why": "connects across different repos/directories; peripheral node `Active Plan Takes Priority Over Product Narrative` unexpectedly reaches hub `RamGrows Voice Front Desk Technical Plan`"
+    },
+    {
+      "source": "Checkpoint Knowledge Graph Protocol",
+      "target": "Controlled Dynamic Agent Policy",
+      "source_files": [
+        "AGENTS.md",
+        "cursor.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "semantically_similar_to",
+      "why": "connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "FastAPI",
+      "target": "RamGrows Voice Front Desk Technical Plan",
+      "source_files": [
+        "backend/requirements.txt",
+        "plans/2026-06-02-001-feat-voice-front-desk-plan.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `FastAPI` unexpectedly reaches hub `RamGrows Voice Front Desk Technical Plan`"
+    },
+    {
+      "source": "HTTPX",
+      "target": "DeepSeek OpenAI-Compatible Proxy",
+      "source_files": [
+        "backend/requirements.txt",
+        "docs/provider-notes.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

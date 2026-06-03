@@ -1,0 +1,16 @@
+{
+  "name": "RamGrows Tax urgent call rubric",
+  "urgent_triggers": [
+    "Angry, high-risk, or reputationally sensitive callers",
+    "Missed, same-day, next-day, or imminent tax deadlines",
+    "Refund status complaints, frozen refunds, or refund delays that sound urgent",
+    "Document problems that block filing or create deadline risk",
+    "IRS, state tax agency, legal, court, levy, lien, or notice mentions",
+    "Audit, examination, or tax-authority investigation mentions",
+    "Garnishment, wage levy, bank levy, seizure, or collection threats",
+    "Identity theft, suspected fraud, or unauthorized return filing",
+    "Urgent document requests from employers, lenders, schools, courts, or agencies",
+    "Caller says they need a human immediately or threatens escalation"
+  ],
+  "default_action": "Create an urgent escalation and tell the caller staff will review the message as soon as possible."
+}
